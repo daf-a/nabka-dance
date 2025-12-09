@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "$2b$10$Q9vzUTLVrg5.rjf8sOR6deeOc/08aRei.V11.yOHpS3e7eyw5NmB2",
+        "role": "admin"
+    },
+    {
+        "id": 2,
+        "username": "dafa",
+        "password": "$2b$10$jY/QZN0fFCLxl6ibh49GleT4vbqVmvnpnvEaaMfcJC1DqsqCk5qH2",
+        "role": "user"
+    },
+    {
+        "id": 3,
+        "username": "dafaa",
+        "password": "$2b$10$wu4Ucai7YigfZGGk7An.iOFkprGlUkeHBn/MDtBL6bto8VBQE4CNK",
+        "role": "user",
+        "email": "dasha.fedoskova@yandex.ru",
+        "bio": "ofpfopopf"
+    }
+]

@@ -1,0 +1,37 @@
+[
+    {
+        "id": 2,
+        "day": "Понедельник",
+        "time": "19:00 - 20:30",
+        "style": "Electro dance",
+        "teacher": "Саша Sunch"
+    },
+    {
+        "id": 4,
+        "day": "Среда",
+        "time": "19:00 - 20:00",
+        "style": "Hip-Hop",
+        "teacher": "Саша Sunch"
+    },
+    {
+        "id": 5,
+        "day": "Пятница",
+        "time": "19:00 - 20:30",
+        "style": "Electro dance",
+        "teacher": "Саша Sunch"
+    },
+    {
+        "day": "Вторник",
+        "time": "17:00-20:00",
+        "style": "hip-hop",
+        "teacher": "Софа",
+        "id": 6
+    },
+    {
+        "day": "Вторник",
+        "time": "16:00-17:00",
+        "style": "hip-hop",
+        "teacher": "Софа",
+        "id": 7
+    }
+]
